@@ -1,0 +1,5 @@
+include MANIFEST.in
+include requirements.txt
+recursive-include ridgeline *.json *.js *.css *.html *.md *.png *.jpg *.jpeg
+include README.md
+include LICENSE

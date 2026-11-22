@@ -1,0 +1,1 @@
+# No additional dependencies beyond Frappe/ERPNext (provided by the bench)
